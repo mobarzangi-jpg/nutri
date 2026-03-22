@@ -1,0 +1,7 @@
+{
+  "name": "nutri",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "custom"
+}
